@@ -246,7 +246,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Developer**: Anish Pujari
 - **Project**: Negative Films Website
 - **Repository**: https://github.com/Anishpuj/negative-films
-- **Live Demo**: [Add your live demo URL here]
+- **Live Demo**: https://negativefilms.netlify.app
 
 ---
 
